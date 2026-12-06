@@ -11,7 +11,7 @@
 
 const GAS_CONFIG = {
   // 例: "https://script.google.com/macros/s/XXXX/exec"
-  URL: "https://script.google.com/macros/s/AKfycbxptce9pO1HdTCNjCfRI5btJ0X7zAtxy4hh68w3TyfVC-5sdzHIsMfT6bcfvAXGA7XL/exec",
+    URL: "https://script.google.com/a/macros/seedplanning.co.jp/s/AKfycbyl204tsGfIAMiI01W7vALljvu4xAq0NDUIfX_f1-sHJUMvn5j6tM5eOFr6ONTMuXGs/exec",
 
   // 任意: 簡易トークン（GAS側の TOKEN と一致させる）
   // GAS側でTOKEN = '' の場合は、ここも '' にする
