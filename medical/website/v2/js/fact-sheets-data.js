@@ -3,6 +3,35 @@
 
 window.FACT_SHEETS = [
   {
+    id: "gps-and-pcps-in-japan",
+    title: "Understanding GPs and PCPs in Japan",
+    subtitle: "Why physician roles matter more than specialty labels in healthcare market research",
+    topicArea: "HCP research",
+    tags: [
+      "Japan",
+      "Primary care",
+      "Recruitment"
+    ],
+    thumbnail: "assets/fact-sheet-hero-doctor-writing-clipboard.jpg",
+    pdf: "pdf/Understanding_GPs_and_PCPs_in_Japan.pdf",
+    keyPoints: [
+      "How Japanese physicians provide first-contact and ongoing care in community clinics and hospital outpatient departments.",
+      "What kakaritsuke-i means for patients and why it matters when defining a primary care sample.",
+      "How to screen for responsibility for diagnosis, treatment initiation, follow-up and referral in the disease being studied.",
+      "Example English screener questions and ways to assign quotas when a physician qualifies for more than one role."
+    ],
+    suggestedQuestions: [
+      "For this condition, do we need the physician patients see first, the one who starts treatment, or the one who manages follow-up?",
+      "Which clinic and hospital outpatient physicians perform that role in Japan?",
+      "How should we assign a physician who meets both the PCP and specialist criteria to a single quota?"
+    ],
+    related: [
+      "physician-mr-guide",
+      "japan-vs-us-environment",
+      "prescribing-behaviors"
+    ]
+  },
+  {
     id: "physician-mr-guide",
     title: "Conducting Physician Market Research in Japan",
     subtitle: "A comprehensive guide for international teams",
