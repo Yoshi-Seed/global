@@ -1,122 +1,203 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <!-- Homepage -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/index.html</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/index.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  
-  <!-- How We Work -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/how-we-work.html</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/how-we-work.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- Rare Disease -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/rare-disease.html</loc>
-    <lastmod>2026-02-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  
-  <!-- Japan Fact Sheets (Insights) -->
-  <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/insights.html</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/insights.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  
-  <!-- About Team -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/about-us.html</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
-  <!-- Contact Us -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/request-report.html</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/rare-disease.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/about-us.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  
-  <!-- Individual Fact Sheets -->
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=physician-mr-guide</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/request-report.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/links.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=physician-mr-guide</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=japan-market-brief</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=japan-market-brief</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=japan-vs-us-environment</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=japan-vs-us-environment</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=prescribing-behaviors</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=prescribing-behaviors</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=health-checkup-system</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=health-checkup-system</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=pricing-process</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=pricing-process</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=patient-recruitment</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=patient-recruitment</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=patient-centered</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=patient-centered</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=tips-healthcare-mr</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=tips-healthcare-mr</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  
   <url>
-    <loc>https://yoshi-seed.github.io/global/medical/website/v2/fact-sheet.html?id=oncology-dynamics</loc>
-    <lastmod>2026-02-02</lastmod>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=oncology-dynamics</loc>
+    <lastmod>2026-05-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Conducting_Physician_Market_Research_in_Japan-A_Comprehensive_Guide_for_International_Teams.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Core_Values_and_Team_Seed_Planning_20251225.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Japan_Market_Brief_Navigating_Structural_Cultural_and_Operational_Complexities_in_Pharmaceutical_Market_Research.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Japan_vs_US_Pharmaceutical_Environment_Key_Differences_in_Prescribing_and_Market_Access.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Japanese_Physicians_Prescribing_Behaviors_and_Psychology.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Japans_Annual_Health_Check-up_System_Overview_and_Insights_for_Pharma_Market.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Japans_Drug_Reimbursement_and_Pricing_Process.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Optimizing_Patient_Recruitment_Strategies_in_the_Japanese_Market.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Patient-Centered_Market_Research_in_Japan.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Seed_Planning_Company_Profile_en.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Team_introduction_Seed_Planning.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Tips_for_Healthcare_MR_in_Japan.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Understanding_Oncology_Dynamics_in_Japan.pdf</loc>
+    <lastmod>2026-05-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=gps-and-pcps-in-japan</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Understanding_GPs_and_PCPs_in_Japan.pdf</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/fact-sheet.html?id=china-nrdl</loc>
+  </url>
+  <url>
+    <loc>https://www.seedplanning.co.jp/global/pmrc/pdf/Chinas_National_Reimbursement_Drug_System.pdf</loc>
   </url>
 </urlset>
