@@ -1,0 +1,11 @@
+# Preserve the standard GitHub Pages exclusions and keep the PMRC backup in Git only.
+exclude:
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - medical/website/v2/
